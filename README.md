@@ -62,7 +62,7 @@ component in Snowboy engine for this benchmark as this is the optimal way of run
 
 ### Prerequisites
 
-The benchmark has been developed on Ubuntu 20.04 with Python 3.8. Clone the repository using
+The benchmark has been developed on Ubuntu 20.04 with Python 3.10. Clone the repository using
 
 ```console
 git clone --recurse-submodules git@github.com:Picovoice/wakeword-benchmark.git
